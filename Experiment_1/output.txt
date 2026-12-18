@@ -1,0 +1,194 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\AKSHAYRAO>ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::62d5:5418:4abc:98b8%5
+   IPv4 Address. . . . . . . . . . . : 172.19.30.191
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::316e:1283:7e29:4527%34
+   IPv4 Address. . . . . . . . . . . : 192.168.64.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+C:\Users\AKSHAYRAO>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-6CL8PT6R
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-5A-75-E8-16
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #3
+   Physical Address. . . . . . . . . : FA-3D-C6-D7-85-84
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #4
+   Physical Address. . . . . . . . . : FE-3D-C6-D7-85-84
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : F8-3D-C6-D7-85-84
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::62d5:5418:4abc:98b8%5(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.30.191(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 09:36:03
+   Lease Expires . . . . . . . . . . : 18 December 2026 10:36:16
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 66600390
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-98-8E-F4-F8-3D-C6-D7-85-84
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-9C-A3-B2
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::316e:1283:7e29:4527%34(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.64.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 570430813
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-98-8E-F4-F8-3D-C6-D7-85-84
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\AKSHAYRAO>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\AKSHAYRAO> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\AKSHAYRAO>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=161ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=166ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=298ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=99ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 99ms, Maximum = 298ms, Average = 181ms
+
+C:\Users\AKSHAYRAO>
+
+C:\Users\AKSHAYRAO>
+
+C:\Users\AKSHAYRAO>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1017::64
+          2404:6800:4000:1017::66
+          2404:6800:4000:1017::65
+          2404:6800:4000:1017::71
+          192.178.193.138
+          192.178.193.100
+          192.178.193.113
+          192.178.193.102
+          192.178.193.101
+          192.178.193.139
+
+
+C:\Users\AKSHAYRAO>tracert google.com
+
+Tracing route to google.com [192.178.193.113]
+over a maximum of 30 hops:
+
+  1    76 ms    17 ms    18 ms  172.19.0.1
+  2    55 ms    90 ms    35 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3    50 ms    77 ms   124 ms  198.18.54.14
+  4     *       20 ms    88 ms  10.127.45.38
+  5     *        *        *     Request timed out.
+  6   214 ms     *        *     198.18.161.97
+  7   181 ms   916 ms   395 ms  198.19.76.6
+  8   373 ms   304 ms   196 ms  192.178.69.242
+  9   116 ms    77 ms   183 ms  ly-in-f113.1e100.net [192.178.193.113]
+
+Trace complete.
+
+C:\Users\AKSHAYRAO>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+F8-3D-C6-D7-85-84   \Device\Tcpip_{202DB88C-E454-4C21-BC81-A63C460BD274}
+00-FF-5A-75-E8-16   Media disconnected
+
+C:\Users\AKSHAYRAO>
